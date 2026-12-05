@@ -4,7 +4,7 @@ Registro vivo. Cada entrega e cada feedback do cliente viram uma linha aqui. Uma
 
 ## Preferências do cliente (valem sempre)
 - Idioma: português brasileiro, tom próximo e comercial.
-- Lojas atendidas até agora: **Líder Phones** (grafia: L-Í-D-E-R P-H-O-N-E-S, "Líderphones" no @, logo pendente) e **Império Phones**.
+- Lojas atendidas até agora: **Líder Phones** (grafia: L-Í-D-E-R P-H-O-N-E-S, "Líderphones" no @, logo pendente), **Império Phones** e **Muca Cell** (grafia "Muca Cell"; o Whisper escreve "Mucasel"; cores preto + dourado; @ impresso na sacola: `@mucacelloficial_`; logo oficial pendente).
 - Gosta de edição "bem bonitinha", com legendas caprichadas e efeitos sonoros marcando os elementos ("plim" em cada cartão).
 - Quando pede "leve", quer dizer **sem cortes bruscos**: zooms suaves, transições de foco e animações curtas e delicadas.
 - Quer autonomia: decidir e executar, sem mandar tutorial.
@@ -17,6 +17,7 @@ Registro vivo. Cada entrega e cada feedback do cliente viram uma linha aqui. Uma
 | 12/2026 | 01.mov: versão suave | v2 `01_suave_PREVIA.mp4` | Legenda em caixa branca arredondada com revelação por palavra, transição por foco puxado, mural de cartões com "plim" | "A ideia ficou massa, mas dá para melhorar bastante". Vai mandar ajustes por partes. | Legenda em caixa branca e mural com "plim" aprovados como conceito |
 | 12/2026 | Animação de cartões em chroma | `avaliacoes_chroma_SIMULACAO.mp4` | 10 cartões estilo Google sobre verde `#00B140`, pop com overshoot, "plim" pentatônico ascendente | Pediu tirar a marcação de simulação: **recusado**, porque seriam avaliações inventadas apresentadas como reais | Mural de avaliações só com avaliações reais da loja (prints do Google). Alternativas: aviso "depoimentos ilustrativos" ou cartões com os diferenciais da própria loja. |
 | 12/2026 | Império Phones: "checklist do upgrade perfeito" | v1 `upgrade_perfeito.mp4` (45,5 s) | 5 clipes 4K, barra de checklist, chips, banner, whip/zoom, cartão final, voz normalizada por clipe | (sem feedback registrado) | Se a fala tiver erro de conteúdo ("metade" no lugar de "parte"), cortar e cobrir com texto correto |
+| 12/2026 | Muca Cell: teste "medo de comprar seminovo?" | v1 `mucacell_teste_v1.mp4` (22,4 s) | Rampa de velocidade 1,65x no recuo de câmera inicial, gancho dessaturado com "MEDO" atrás da cabeça (máscara MODNet), revelação de cor + drop da trilha em "Aqui na Muca Cell", enquadramento no rosto com estabilização só do tremor, cartões de vidro fosco com check e "plim" subindo, títulos em par (Inter Black + Display Light Italic dourado), legenda em caixa preta com palavra ativa dourada, cartela tipográfica com @ da sacola, trilha sintetizada a ~121 BPM no tempo da fala, −14 LUFS | (aguardando) | — |
 
 ## Estudo de referências
 | Data | Pasta | Vídeos | Resultado |

@@ -24,6 +24,8 @@ Valores-padrão. Desvios são permitidos quando o material pede, mas precisam se
 | Punch-in de jump cut | 112–125% (alternando com 100%) |
 | Push-in contínuo | 2–5% por segundo, curva ease-in-out |
 | Primeira palavra ou movimento | ≤ 0,2 s |
+| Início da 1ª palavra de cada frase | O Whisper costuma adiantá-lo (põe a pausa dentro da palavra). Medir na envoltória de 10 ms (primeira janela acima de ~−30 dBFS depois do silêncio) antes de cortar ou sincronizar texto e drop. |
+| Abertura sem fala (recuo de câmera, produto) | Rampa de velocidade 1,5–1,8x até a 1ª palavra, sem misturar quadros (misturar gera "fantasma") |
 
 ## Tipografia (1080x1920)
 
@@ -96,8 +98,12 @@ Outras ferramentas disponíveis: `anlmdn` (ruído mais forte), `adeclick`, `arnn
 | Premium/produto | cinematográfico minimalista, pulsos graves, risers | 90–110 |
 | Emoção/depoimento real | piano e cordas suaves | 70–90 |
 
-### Efeitos sintetizados (sem custo de licença)
-Já implementados em Python/numpy nas edições anteriores (`ferramentas/projetos_anteriores/`): whoosh (ruído com passa-banda varrendo), impacto (queda de sub + clique), ding/plim (parciais de sino), pop, pad de acorde. Riser, digitação e tom grave podem ser feitos do mesmo jeito.
+### Efeitos e trilha sintetizados (sem custo de licença)
+Módulo `ferramentas/editor/sintese.py`: whoosh, swish, impacto, boom, ding/plim, pop, shimmer, "plim" de caixa registradora, riser, sucção reversa, prato; e trilha completa (bumbo, palma, chimbal, caixa, baixo, pluck, pad, reverb, sidechain, ducking pela voz).
+- Trilha no tempo da fala: escolher o BPM para que um número inteiro de tempos caia entre a revelação (drop) e a cartela (ex.: 33 tempos ≈ 121 BPM).
+- Tirar sub-grave abaixo de ~40 Hz e baixar 3–4 dB abaixo de 75 Hz: celular não reproduz e isso rouba volume da normalização.
+- Música ~12 dB abaixo da voz (RMS) durante a fala, com recorte de −3,5 dB em 2,5 kHz; sobe +6 dB na cartela.
+- Não confiar no `showspectrumpic` com escala log para achar tons: conferir a energia por banda com FFT.
 
 ## Exportação
 

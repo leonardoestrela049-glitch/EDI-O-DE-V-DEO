@@ -10,11 +10,13 @@ print(f"quadros com zoom-in contínuo (>0.15px/q): {np.mean(zm>0.15)*100:.0f}%  
 cc = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
 info = json.loads(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","json",src],capture_output=True).stdout)
 dur = float(info["format"]["duration"]); hs, ss, vs, labs = [], [], [], []
-raw = subprocess.run(["ffmpeg","-v","error","-i",src,"-vf","fps=2","-f","rawvideo","-pix_fmt","bgr24","-"],capture_output=True).stdout
-fr = np.frombuffer(raw, np.uint8).reshape(-1, 1280, 720, 3)
+# decodifica a 2 q/s em 720 de largura (qualquer resolução/rotação de origem)
+raw = subprocess.run(["ffmpeg","-v","error","-i",src,"-vf","fps=2,scale=720:-2","-f","rawvideo","-pix_fmt","bgr24","-"],capture_output=True).stdout
+dims = subprocess.run(["ffmpeg","-v","error","-i",src,"-vf","scale=720:-2","-frames:v","1","-f","rawvideo","-pix_fmt","gray","-"],capture_output=True).stdout
+fr = np.frombuffer(raw, np.uint8).reshape(-1, len(dims) // 720, 720, 3)
 for f in fr:
     g = cv2.cvtColor(f, cv2.COLOR_BGR2GRAY)
-    faces = cc.detectMultiScale(g, 1.15, 6, minSize=(90, 90))
+    faces = cc.detectMultiScale(g, 1.15, 6, minSize=(60, 60))
     for (x, y, w, h) in faces[:1]:
         roi = f[y + int(h*.45):y + int(h*.75), x + int(w*.2):x + int(w*.8)]  # bochechas
         hsv = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV).reshape(-1, 3); lab = cv2.cvtColor(roi, cv2.COLOR_BGR2LAB).reshape(-1, 3).astype(float)
