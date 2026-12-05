@@ -92,6 +92,7 @@ Notificação estilo iOS, conversa de WhatsApp e cartão de avaliação são ent
 
 ### Marca
 - Logo animado no fechamento (traço que desenha, brilho, monograma) com som próprio: 2–4 s.
+- **Logo que chega como imagem (JPEG/PNG sobre fundo)**: recortar sem redesenhar nem trocar cores. Ajustar o fundo por polinômio e usar a camada P = I − (1 − a)·B (sombra = preto com alfa, só o lado escuro), que reproduz o original exatamente quando parada. Separar em peças (emblema, letras, fios) para animar em sequência. Se uma sombra cai sobre outra peça, preencher a sombra por baixo e recalcular a peça de cima contra a parede sombreada. Fundo da vinheta no mesmo tom do fundo do logo, se o logo tiver cores escuras (texto azul-marinho pede fundo claro). Modelo: `ferramentas/projetos_anteriores/vinheta_imperio_logo.py`. Conferir o último quadro contra o original (cor média de cada cor da marca).
 - Cores e fontes da marca sempre que existirem. Sem marca definida, usar a paleta neutra premium (creme, preto e um destaque).
 
 ## 7. Cor e imagem

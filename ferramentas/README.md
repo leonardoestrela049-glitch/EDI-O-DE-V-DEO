@@ -31,5 +31,6 @@ Servem de base reutilizável: cadeia de voz, loudnorm em 2 passagens, legendas A
 | `edit3.py` | 01.mov, versão suave (caixa branca, foco puxado, mural de cartões com plim) |
 | `edit4_muca.py` | Muca Cell, teste "medo de comprar seminovo?": rampa de velocidade na abertura, gancho dessaturado com título atrás da cabeça (MODNet), revelação de cor no drop, cartões de vidro com check, títulos em par (pesada + itálico), cartela com @ da loja, trilha sintetizada no tempo da fala |
 | `edit4_muca_cartoes_chroma.py` | Os cartões de check do `edit4_muca.py` exportados sobre verde `#00FF00` (cartão opaco, sem fade, áudio com pop + "plim"): modelo para exportar elementos em chroma |
+| `vinheta_imperio_logo.py` | Vinheta de final com logo recebido como imagem: recorte com sombras (P = I − (1 − a)·B), peças animadas em sequência (emblema, letras, fios), brilho no dourado, som sintetizado. `--matte` confere o recorte |
 | `anim_reviews.py` | cartões animados sobre chroma verde, com "plim" |
 | `faces*.py`, `transcribe2.py` | detecção de rosto e transcrição por clipe |
