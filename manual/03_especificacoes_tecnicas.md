@@ -113,5 +113,12 @@ Módulo `ferramentas/editor/sintese.py`: whoosh, swish, impacto, boom, ding/plim
 | Cor | `-colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv` + conversão explícita `out_color_matrix=bt709:out_range=tv` |
 | Áudio | AAC 48 kHz estéreo, 192–320 kbps |
 | Contêiner | MP4 com `-movflags +faststart` |
-| Alternativas | MOV ProRes 4444 com alfa (`prores_ks -profile:v 4444 -pix_fmt yuva444p10le`) para animações sobrepostas. Chroma verde `#00B140` quando pedirem fundo de chroma. |
+| Alternativas | MOV ProRes 4444 com alfa (`prores_ks -profile:v 4444 -pix_fmt yuva444p10le`) para animações sobrepostas. Chroma: ver "Exportação em chroma key" abaixo. |
 | Nome do arquivo | `<cliente>_<tema>_<versão>.mp4` (ex.: `liderphones_black_v1.mp4`) |
+
+### Exportação em chroma key (elemento para o cliente sobrepor no CapCut etc.)
+- Verde **`#00FF00`**, não `#00B140`. Medido no recorte (distância U/V normalizada, como no `chromakey` do ffmpeg): o `#00FF00` fica a 0,37 de todas as cores dos cartões (cinza escuro, branco, dourado); o `#00B140` fica a 0,22. Com tolerância 0,30, o `#00B140` apagou os cartões escuros e o dourado; o `#00FF00` saiu limpo de 0,12 a 0,30.
+- Nada semitransparente sobre o verde: vidro fosco vira cartão **opaco** no tom médio do vidro, sem sombra nem brilho difuso. Entradas e saídas por escala/deslize, **sem fade** (cada quadro de fade vira um cartão esverdeado depois do recorte).
+- Mesma conversão de cor da entrega (`scale=out_color_matrix=bt709:out_range=tv`); sem ela o verde decodifica como (0,215,0). Conferir o verde decodificado num canto do quadro.
+- Quadro cheio 1080x1920 com o elemento na posição da edição, H.264 CRF 12. Áudio com os efeitos do elemento (pico −6 dBFS), para o cliente silenciar se não quiser.
+- QC: recortar com `chromakey=0x00FF00:<0,12 e 0,30>:0.04` sobre um quadro real e olhar a borda e o dourado. Não usar `despill` no teste: ele puxa o dourado para laranja.
