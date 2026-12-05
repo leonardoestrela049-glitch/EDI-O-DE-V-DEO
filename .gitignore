@@ -1,0 +1,14 @@
+# Mídia nunca vai para o repositório (originais ficam no Drive do cliente)
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.mkv
+*.wav
+*.mp3
+*.aac
+*.m4a
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,146 @@
+{
+ "dur": 48.41,
+ "lufs_I": -14.1,
+ "LRA": 2.8,
+ "true_peak_dBTP": -1.2,
+ "short_term_p10_p90": [
+  -15.9,
+  -13.1
+ ],
+ "speech_rms_dB": -17.2,
+ "gaps_rms_dB": -19.2,
+ "voice_minus_bed_dB": 2.0,
+ "n_gaps": 5,
+ "no_speech_runs": [],
+ "speech_bands_dB_rel": {
+  "20-100": -10.4,
+  "100-250": -16.9,
+  "250-800": -4.4,
+  "800-2500": -3.3,
+  "2500-6000": -12.5,
+  "6000-10000": -25.3,
+  "10000-16000": -30.0,
+  "16000-22050": -48.4
+ },
+ "gap_bands_dB_rel": {
+  "20-100": -10.6,
+  "100-250": -16.7,
+  "250-800": -5.1,
+  "800-2500": -2.5,
+  "2500-6000": -16.8,
+  "6000-10000": -30.2,
+  "10000-16000": -35.3,
+  "16000-22050": -51.2
+ },
+ "stereo_corr": 0.998,
+ "side_minus_mid_dB": -30.0,
+ "tempo_bpm": 103.4,
+ "n_beats": 80,
+ "cuts": [
+  {
+   "t": 4.238,
+   "beat_dist": 0.058,
+   "transient": 2.109999895095825,
+   "in_speech": true,
+   "hf_rise_dB": 5.1
+  },
+  {
+   "t": 6.106,
+   "beat_dist": 0.022,
+   "transient": 1.2699999809265137,
+   "in_speech": true,
+   "hf_rise_dB": 6.3
+  },
+  {
+   "t": 11.545,
+   "beat_dist": 0.237,
+   "transient": 1.2300000190734863,
+   "in_speech": true,
+   "hf_rise_dB": 6.0
+  },
+  {
+   "t": 15.048,
+   "beat_dist": 0.187,
+   "transient": 1.6699999570846558,
+   "in_speech": true,
+   "hf_rise_dB": 2.9
+  },
+  {
+   "t": 16.55,
+   "beat_dist": 0.145,
+   "transient": 1.2000000476837158,
+   "in_speech": false,
+   "hf_rise_dB": -1.1
+  },
+  {
+   "t": 17.084,
+   "beat_dist": 0.285,
+   "transient": 3.259999990463257,
+   "in_speech": true,
+   "hf_rise_dB": 2.8
+  },
+  {
+   "t": 21.421,
+   "beat_dist": 0.268,
+   "transient": 2.440000057220459,
+   "in_speech": false,
+   "hf_rise_dB": 5.1
+  },
+  {
+   "t": 22.456,
+   "beat_dist": 0.118,
+   "transient": 2.9800000190734863,
+   "in_speech": true,
+   "hf_rise_dB": -5.2
+  },
+  {
+   "t": 26.493,
+   "beat_dist": 0.071,
+   "transient": 1.6699999570846558,
+   "in_speech": true,
+   "hf_rise_dB": -0.5
+  },
+  {
+   "t": 29.663,
+   "beat_dist": 0.104,
+   "transient": 1.3200000524520874,
+   "in_speech": true,
+   "hf_rise_dB": 6.3
+  },
+  {
+   "t": 32.966,
+   "beat_dist": 0.122,
+   "transient": 1.75,
+   "in_speech": true,
+   "hf_rise_dB": 3.9
+  },
+  {
+   "t": 34.134,
+   "beat_dist": 0.092,
+   "transient": 1.75,
+   "in_speech": true,
+   "hf_rise_dB": 1.8
+  },
+  {
+   "t": 36.47,
+   "beat_dist": 0.078,
+   "transient": 3.559999942779541,
+   "in_speech": true,
+   "hf_rise_dB": 0.6
+  },
+  {
+   "t": 40.741,
+   "beat_dist": 0.06,
+   "transient": 2.119999885559082,
+   "in_speech": true,
+   "hf_rise_dB": 2.9
+  }
+ ],
+ "cuts_on_beat_frac_<=80ms": 0.36,
+ "random_on_beat_frac_<=80ms": 0.26,
+ "cuts_with_transient_frac": 1.0,
+ "words": 176,
+ "wpm_overall": 218.2,
+ "wpm_while_talking": 220.2,
+ "first_word_at": 0.0
+}

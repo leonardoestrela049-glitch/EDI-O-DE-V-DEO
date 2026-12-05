@@ -1,0 +1,23 @@
+[  0.00-  3.96]  Eu acho que depois de hoje você não vai mais querer usar o filtro de CapCut nos seus vídeos.
+[  4.10-  7.92]  Porque eu vou te mostrar a forma mais profissional de colorizar os seus vídeos no seu celular.
+[  8.08- 13.38]  Só usando a ferramenta básica do CapCut e um toque final pra dar aquele aroma de câmera profissional.
+[ 13.60- 13.88]  Vai lá.
+[ 13.94- 18.62]  Aqui eu vou usar um vídeo com perfil de cor log, já que eu sempre gravo em log e indico que você grave também.
+[ 18.86- 21.82]  Mas se você não tiver um vídeo em log, pode usar o normal, vai funcionar.
+[ 21.88- 25.74]  A gente vai ajustar e começa com correção de cor pra dar uma base na imagem.
+[ 25.94- 27.80]  Agora em saturação, aumenta tudo.
+[ 27.80- 31.76]  Agora a gente vai em gráficos e nessa curva aqui vamos criar um formato em S.
+[ 31.82- 34.86]  Quanto mais acentuada a sua curva, mais contrastado seu vídeo.
+[ 34.92- 40.64]  Na curva vermelha, cria 3 pontos e puxa o ponto inferior levemente pra baixo pra dar esse tom azul nas sombras.
+[ 40.78- 46.02]  E na curva azul, você cria 2 pontos e puxa o superior levemente pra baixo, esquentando os realces.
+[ 46.20- 47.80]  Só que o color grading já tá feito.
+[ 47.94- 53.44]  Agora a gente vai em HSL e aumenta a saturação de cada cor individualmente pra equilibrar da forma que você quiser.
+[ 53.54- 55.18]  E como sempre, um pouco de nitidez.
+[ 55.44- 56.28]  Agora quer ver uma mágica?
+[ 56.28- 59.90]  Abre a galeria de efeitos e procura esse efeito aqui, chamado suave.
+[ 59.96- 62.94]  Agora coloca o valor em 15 e você vai ter esse glow bonito.
+[ 63.18- 67.90]  Mas que tal você pular todo esse caminho e já ter essas cores direto da gravação do seu iPhone, sem precisar de CapCut?
+[ 68.06- 73.48]  Comenta a cor aqui embaixo que eu te mando as cores que nós usamos e o método pra você já gravar com essas cores no seu iPhone.
+[ 73.70- 77.78]  Ou seja, mesmo gravando em log, você consegue uma cor excelente mesmo editando no celular.
+[ 78.00- 84.02]  E não esquece de mandar esse vídeo pra aquele amigo ou amiga que tem medo de gravar em log só porque vai colorizar no CapCut depois.
+[ 84.02- 89.28]  Não esquece também de seguir a gente aqui embaixo e a gente se vê no meio do caminho.

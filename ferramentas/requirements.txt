@@ -1,0 +1,5 @@
+numpy==2.5.5
+pillow==13.0.0
+opencv-python-headless==4.14.0.94
+faster-whisper==1.2.1
+librosa==1.0.1
